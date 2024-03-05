@@ -5,12 +5,6 @@ Welcome to the cad_scripts wiki!
 
 -CVS
 
-/usr/bin/cvs -d :pserver:c34650:"dGOfX8478"@cad-cvs.microchip.com:2405/cvs_MCU16 login
-"cvs login" from command prompt
-CVS Root: :pserver:c34650@cad-cvs.microchip.com:2405/cvs_MCU16
-Username: c34650
-Password: dGOfX8478
-
 cvs tag -F current <file_name>
 
 $SESSION_MANAGER local/unix:@/tmp/.ICE-unix/14766,unix/unix:/tmp/.ICE-unix/14766
